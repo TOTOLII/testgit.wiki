@@ -9,3 +9,12 @@
 
 4. 새 브릿지 생성 방법
    team > Switch To > New Branch 
+
+5. 팀 만들기
+   create team
+
+6. 팀 오너가 기본 프로젝트 모양을 잡아줘야 함.
+   dynamic web project 생성 > .setting, .classpath, WEB-INF(classes) 를 선택 후 team > ignore 생성 > ignore.io에서 java-web & eclips 선택후 검색 > 
+   나오는 내용을 .gitignore에 붙여 넣기.
+
+7. 프로젝트 기본 모양 생성
